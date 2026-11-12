@@ -1,0 +1,26 @@
+[
+{
+  "directory": "/Users/baileyemichaelis/CPP/CHIP-8/build",
+  "command": "/usr/bin/clang++  -I/opt/homebrew/include -g -std=c++17 -arch arm64 -o CMakeFiles/CHIP8.dir/main.cpp.o -c /Users/baileyemichaelis/CPP/CHIP-8/main.cpp",
+  "file": "/Users/baileyemichaelis/CPP/CHIP-8/main.cpp",
+  "output": "CMakeFiles/CHIP8.dir/main.cpp.o"
+},
+{
+  "directory": "/Users/baileyemichaelis/CPP/CHIP-8/build",
+  "command": "/usr/bin/clang++  -I/opt/homebrew/include -g -std=c++17 -arch arm64 -o CMakeFiles/CHIP8.dir/Chip8.cpp.o -c /Users/baileyemichaelis/CPP/CHIP-8/Chip8.cpp",
+  "file": "/Users/baileyemichaelis/CPP/CHIP-8/Chip8.cpp",
+  "output": "CMakeFiles/CHIP8.dir/Chip8.cpp.o"
+},
+{
+  "directory": "/Users/baileyemichaelis/CPP/CHIP-8/build",
+  "command": "/usr/bin/clang++  -I/opt/homebrew/include -g -std=c++17 -arch arm64 -o CMakeFiles/CHIP8.dir/Display.cpp.o -c /Users/baileyemichaelis/CPP/CHIP-8/Display.cpp",
+  "file": "/Users/baileyemichaelis/CPP/CHIP-8/Display.cpp",
+  "output": "CMakeFiles/CHIP8.dir/Display.cpp.o"
+},
+{
+  "directory": "/Users/baileyemichaelis/CPP/CHIP-8/build",
+  "command": "/usr/bin/clang++  -I/opt/homebrew/include -g -std=c++17 -arch arm64 -o CMakeFiles/CHIP8.dir/Audio.cpp.o -c /Users/baileyemichaelis/CPP/CHIP-8/Audio.cpp",
+  "file": "/Users/baileyemichaelis/CPP/CHIP-8/Audio.cpp",
+  "output": "CMakeFiles/CHIP8.dir/Audio.cpp.o"
+}
+]

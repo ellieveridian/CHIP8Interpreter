@@ -1,0 +1,1 @@
+/usr/bin/clang++ -g -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/CHIP8.dir/main.cpp.o CMakeFiles/CHIP8.dir/Chip8.cpp.o CMakeFiles/CHIP8.dir/Display.cpp.o CMakeFiles/CHIP8.dir/Audio.cpp.o -o CHIP8  -Wl,-rpath,/opt/homebrew/lib /opt/homebrew/lib/libSDL3.0.dylib
